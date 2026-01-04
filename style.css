@@ -1,0 +1,157 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  background: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Container ===== */
+.container {
+  background: #ffffff;
+  width: 420px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Heading ===== */
+.container h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* ===== Form Card ===== */
+.form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-card input,
+.form-card select {
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* ===== Button ===== */
+.form-card button {
+  padding: 10px;
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-card button:hover {
+  background: #0056b3;
+}
+
+/* ===== Expense List ===== */
+ol {
+  list-style: none;
+  margin-top: 10px;
+}
+
+ol li {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+ol li strong {
+  color: #007bff;
+}
+
+/* ===== Actions ===== */
+.actions {
+  margin-top: 5px;
+}
+
+.actions button {
+  padding: 5px 10px;
+  font-size: 13px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.actions button:first-child {
+  background: #dc3545;
+  color: white;
+}
+
+.actions button:last-child {
+  background: #28a745;
+  color: white;
+}
+
+/* ===== Total ===== */
+#total {
+  margin-top: 15px;
+  text-align: center;
+  color: #333;
+}
+
+/* ================= MEDIA QUERIES ================= */
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  body {
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .container h1 {
+    font-size: 20px;
+  }
+
+  .form-card input,
+  .form-card select,
+  .form-card button {
+    font-size: 14px;
+  }
+}
+
+/* ===== Tablet ===== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    width: 80%;
+  }
+}
+
+/* ===== Desktop Large ===== */
+@media (min-width: 1200px) {
+  .container {
+    width: 450px;
+  }
+}

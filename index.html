@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+  <h1>Expense Tracker</h1>
+
+  <div class="form-card">
+    <input type="number" id="price" placeholder="Amount">
+
+    <select id="language">
+      <option value="Food">Food</option>
+      <option value="Petrol">Petrol</option>
+      <option value="Health">Health</option>
+      <option value="Travel">Travel</option>
+    </select>
+
+    <input type="text" id="remarks" placeholder="Remarks">
+
+    <button onclick="addTodo()">Add Expense</button>
+  </div>
+
+  <ol id="ol"></ol>
+  <h2 id="total">Total Expense: Rs 0</h2>
+</div>
+
+
+<script src="./App.js"></script>
+</body>
+</html>
